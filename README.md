@@ -1,0 +1,2 @@
+# avgsum
+calculate avgscore
